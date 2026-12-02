@@ -1,4 +1,4 @@
-[12/2/2026 5:48 PM] Emnet: import java.util.*;
+import java.util.*;
 
 /**
  * CPU Scheduling Demo (menu driven)
@@ -96,7 +96,7 @@ public class CPUScheduler {
         for (Process p : procs)
             System.out.println("P" + p.pid + "\t" + p.at + "\t" + p.bt + "\t" + p.pri);
     }
-[12/2/2026 5:48 PM] Emnet: static int readInt(String prompt, int min, int max) {
+static int readInt(String prompt, int min, int max) {
         while (true) {
             System.out.print(prompt);
             String line = sc.nextLine().trim();
